@@ -1,5 +1,7 @@
 # Exoplanet-validation-with-Kepler-data
-using Kepler mission data from NASA Exoplanet archive
+Using Kepler mission data (KOI Table Cumulative list) from NASA Exoplanet archive 
+Catalog DOI 10.26133/NEA4
+
 
 Usage:
 1. open .ipynb file in Jupyter Notebook
